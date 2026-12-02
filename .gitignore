@@ -7,3 +7,4 @@ checkpoints/
 *.pt
 .env
 feedback.jsonl
+.DS_Store

@@ -1,7 +1,7 @@
 # Demo script (~7 minutes)
 
 ```bash
-.venv/bin/streamlit run app/streamlit_app.py      # http://localhost:8501
+streamlit run app/streamlit_app.py      # http://localhost:8501
 ```
 Keep "Draft with Claude" off unless `.env` has a key. The templates are instant and need no network.
 
@@ -48,7 +48,7 @@ real investigator decisions from a clinical trial, not synthetic labels."
   number that matters.
 - Engine replay: same call as the device-CST engine, 81% → 91%.
 - The abstention curve shows physician review load against accuracy.
-- Finding to close on (`eval/REPORT.md` §4): a learned policy predicts investigators better than
+- Finding to close on ([REPORT.md](REPORT.md) §4): a learned policy predicts investigators better than
   the protocol (κ 0.44 → 0.52, CI excludes 0). Investigators react to absolute thickness and get
   cautious at long intervals, which the rules ignore. "That's imitation, not better care. The next
   step is to learn from outcomes, and the feedback log is where that data comes from."

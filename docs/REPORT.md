@@ -123,7 +123,7 @@ The gain over the protocol is real: Δaccuracy is +1.9 to +7.7 points and Δκ i
 (95% CI, eye-level paired bootstrap). The learned policy fixes 39% of protocol disagreements but
 breaks 14% of protocol agreements.
 
-Investigators respond to two things the rules ignore (`eval/figures/learned_policy_importance.png`):
+Investigators respond to two things the rules ignore ([`eval/figures/learned_policy_importance.png`](../eval/figures/learned_policy_importance.png)):
 - **Absolute thickness**, not just change against the reference.
 - **Interval length.** When the protocol says extend, investigators do so 70% of the time at
   4–6 wk but only 43–54% at 8 wk or more. They get more cautious as intervals lengthen.
